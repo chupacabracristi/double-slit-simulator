@@ -1,4 +1,4 @@
-"""Unit tests for the custom ComplexNumber class."""
+#unit tests for the custom complex nr class
 
 import math
 import pytest
